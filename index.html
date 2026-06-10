@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>도화선 사주 · 지표 도출 리포트 (5/6–6/8)</title>
+<title>도화선 사주 · 지표 도출 리포트 (5/6–6/10)</title>
 <link rel="preconnect" href="https://cdn.jsdelivr.net">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
@@ -95,10 +95,10 @@
     <h1>도화선 사주 <span class="em">지표 도출 리포트</span></h1>
     <p class="sub">연애운(사주) 무료배포(5/6)·유료배포(6/5)와 일일사주(5/30) 출시 이후 핵심 성과 지표 — 데이터분석가 × PM 공동 분석</p>
     <div class="meta">
-      <span>📅 분석기간 <b>2026.05.06 – 06.09</b> (KST)</span>
+      <span>📅 분석기간 <b>2026.05.06 – 06.10</b> (KST)</span>
       <span>💳 통화 <b>KRW</b></span>
       <span>🗂 출처 <b>Amplitude dohwaseon-prod</b></span>
-      <span>🕐 데이터 기준일 <b>2026.06.09</b></span>
+      <span>🕐 데이터 기준일 <b>2026.06.10</b></span>
     </div>
   </div>
 </div>
@@ -108,44 +108,44 @@
   <!-- DATA CAUTION -->
   <div class="caution">
     <b>⚠️ 데이터 해석 주의</b> — prod Amplitude 프로젝트 생성/트래킹 시작이 <b>약 5/20</b>입니다. 연애운 무료배포는 5/6였지만
-    <b>실측 데이터는 사실상 5/21부터</b>이며, 전체 트래픽은 <b>6/1부터 본격화</b>(DAU 6/1 80 → 6/8 136 → <b>6/9 257 급증</b>)됐습니다.
-    따라서 "5/6 기준" 수치도 대부분 6월(특히 6/9) 데이터입니다. 성별·연령은 이벤트속성(<code>info_form_submit.gender / birth_year</code>) 기준이며
+    <b>실측 데이터는 사실상 5/21부터</b>이며, 전체 트래픽은 <b>6/1부터 본격화</b>(DAU 6/1 80 → 6/8 136 → <b>6/9 257 피크</b> → 6/10 240)됐습니다.
+    따라서 "5/6 기준" 수치도 대부분 6월(특히 6/9–6/10) 데이터입니다. 성별·연령은 이벤트속성(<code>info_form_submit.gender / birth_year</code>) 기준이며
     일부 유저속성(<code>gp:gender</code>)은 백필 누락으로 사용하지 않았습니다.
   </div>
 
   <!-- ============ EXEC SUMMARY ============ -->
   <section>
     <div class="sec-head"><div class="sec-no">★</div><h2>한눈에 보는 핵심 성과</h2></div>
-    <p class="sec-sub">5/6–6/9 전 서비스 통합 (KST)</p>
+    <p class="sec-sub">5/6–6/10 전 서비스 통합 (KST)</p>
     <div class="kpis">
-      <div class="kpi"><div class="v">717<small>명</small></div><div class="l">전체 활성 고유유저 (≈MAU)</div></div>
-      <div class="kpi"><div class="v">257<small>명</small></div><div class="l">최고 DAU (6/9 급증)</div></div>
-      <div class="kpi accent"><div class="v">~196,000<small>원</small></div><div class="l">추정 매출 (실결제 ~40건 · 확정 132,300원)</div></div>
-      <div class="kpi accent"><div class="v">54<small>명</small></div><div class="l">유료결과 도달 (payment_completed 40건 과소집계)</div></div>
+      <div class="kpi"><div class="v">893<small>명</small></div><div class="l">전체 활성 고유유저 (≈MAU)</div></div>
+      <div class="kpi"><div class="v">257<small>명</small></div><div class="l">최고 DAU (6/9 피크 · 6/10 240)</div></div>
+      <div class="kpi accent"><div class="v">~201,000<small>원</small></div><div class="l">추정 매출 (실결제 ~41건 · 확정 147,000원)</div></div>
+      <div class="kpi accent"><div class="v">60<small>명</small></div><div class="l">유료결과 도달 (payment_completed 49건 과소집계)</div></div>
     </div>
     <div class="kpis">
-      <div class="kpi"><div class="v">82.9%</div><div class="l">연애운 여성 비중 (여성향 가설 ✓)</div></div>
-      <div class="kpi"><div class="v">55.9%</div><div class="l">유료결과 도달율 (결제시도→유료결과 도달 · 성공률 아님)</div></div>
-      <div class="kpi"><div class="v">150<small>명</small></div><div class="l">일일사주 결과도달 (11일)</div></div>
-      <div class="kpi"><div class="v" style="color:var(--warn)">7.4%</div><div class="l">일일사주 D+1 리텐션 ⚠</div></div>
+      <div class="kpi"><div class="v">83.3%</div><div class="l">연애운 여성 비중 (여성향 가설 ✓)</div></div>
+      <div class="kpi"><div class="v">41.8%</div><div class="l">유료결과 도달율 (결제시도→유료결과 도달 · 성공률 아님)</div></div>
+      <div class="kpi"><div class="v">163<small>명</small></div><div class="l">일일사주 결과도달 (12일)</div></div>
+      <div class="kpi"><div class="v" style="color:var(--warn)">7.2%</div><div class="l">일일사주 D+1 리텐션 ⚠</div></div>
     </div>
     <div class="talk">
-      <div class="line"><div class="who pm">PM</div><div class="bubble"><b>세 줄 요약.</b> ① <b>여성향 가설은 더 뚜렷해졌다</b> — 연애운 여성 83%, 일일사주 70%. ② <b>유입은 인스타그램이 압도적</b>이고 6/9 트래픽이 폭증(DAU 257)했다. ③ 다만 <b>일일사주 재방문(D+1 7.4%)</b>·<b>크로스셀 완료 미확정(의향은 강함)</b>·<b>결제 트래킹 누락</b>이 새는 구멍이다.</div></div>
-      <div class="line"><div class="who da">DA</div><div class="bubble"><b>매출 정정.</b> <code>payment_completed</code>는 40건만 잡히지만 <b>유료결과 도달(paid_result_redirect)은 54명</b> — 이벤트가 과소집계됩니다. 쿠폰 무료(14명) 제외 시 <b>실결제 ≈40건, 추정 매출 ≈196,000원</b>(확정 청구액 132,300원은 하한). 6/9 대량 유입으로 비율 지표(도달율 등)는 희석됐으니 방향성으로 읽되, <b>결제 이벤트 정합성 점검</b>이 시급합니다.</div></div>
+      <div class="line"><div class="who pm">PM</div><div class="bubble"><b>세 줄 요약.</b> ① <b>여성향 가설은 더 뚜렷해졌다</b> — 연애운 여성 83%, 일일사주 70%. ② <b>유입은 인스타그램이 압도적</b>이고 6/9 트래픽이 폭증(DAU 257, 6/10 240)했다. ③ 다만 <b>일일사주 재방문(D+1 7.2%)</b>·<b>크로스셀 완료 미확정(의향은 강함)</b>·<b>결제 트래킹 누락</b>이 새는 구멍이다.</div></div>
+      <div class="line"><div class="who da">DA</div><div class="bubble"><b>매출 정정.</b> <code>payment_completed</code>는 49건(유료 30건)만 잡히지만 <b>유료결과 도달(paid_result_redirect)은 60명</b> — 이벤트가 과소집계됩니다. 쿠폰 무료(19명) 제외 시 <b>실결제 ≈41건, 추정 매출 ≈201,000원</b>(확정 청구액 147,000원은 하한). 6/9–6/10 대량 유입으로 비율 지표(도달율 등)는 희석됐으니 방향성으로 읽되, <b>결제 이벤트 정합성 점검</b>이 시급합니다.</div></div>
     </div>
   </section>
 
   <!-- ============ SECTION 1 ============ -->
   <section>
     <div class="sec-head"><div class="sec-no">1</div><h2>접속 · 활성 · 회원가입</h2></div>
-    <p class="sec-sub">도메인 조회수 / DAU·MAU / 회원가입자 — 5/6–6/9</p>
+    <p class="sec-sub">도메인 조회수 / DAU·MAU / 회원가입자 — 5/6–6/10</p>
 
     <div class="card">
       <h3>전체 DAU 추이 <span class="tag">_active · 일별</span></h3>
-      <p class="desc">서비스 전체 일별 활성 고유유저. 5/20까지 0 → 일일사주 배포(5/30) 직후 점화 → 6/1부터 본격 성장, <b>6/9 최고 257명 급증</b>.</p>
+      <p class="desc">서비스 전체 일별 활성 고유유저. 5/20까지 0 → 일일사주 배포(5/30) 직후 점화 → 6/1부터 본격 성장, <b>6/9 최고 257명 급증, 6/10 240명 유지</b>.</p>
       <div class="chart-box"><canvas id="cDau"></canvas></div>
-      <div class="kp good"><span class="ic">▲</span><b>6/9 트래픽 폭증.</b> 6/1~6/9 일평균 <b>약 88명</b>, <b>피크 6/9 257명</b>(6/8 136의 약 2배). 5/21~5/28은 하루 1~2명 수준 → 실질 성장은 일일사주+유료배포 이후, 특히 6/9 인스타 유입 급증과 일치.</div>
-      <p class="src">출처: eventsSegmentation · [Amplitude] Any Active Event · uniques · interval 1</p>
+      <div class="kp good"><span class="ic">▲</span><b>6/9–6/10 트래픽 폭증·유지.</b> 6/1~6/10 일평균 <b>약 103명</b>, <b>피크 6/9 257명</b>(6/8 136의 약 2배) → <b>6/10 240명</b>으로 고수준 유지. 5/21~5/28은 하루 1~2명 → 실질 성장은 일일사주+유료배포 이후, 특히 6/9 인스타 유입 급증과 일치.</div>
+      <p class="src">출처: eventsSegmentation · [Amplitude] Any Active Event · uniques · interval 1 · 5/20–6/10</p>
     </div>
 
     <div class="grid2">
@@ -153,16 +153,16 @@
         <h3>도메인 접속 <span class="tag">조회수 vs 고유</span></h3>
         <p class="desc">진입 지표 3종 — <code>domain_page</code>·<code>landing_dohwaseon</code>·<code>daily_intro_view</code>. 중복 포함 조회수(totals)와 고유 접속자(uniques) 비교.</p>
         <div class="chart-box sm"><canvas id="cDomain"></canvas></div>
-        <div class="kp"><span class="ic">●</span> <code>domain_page</code> 조회 <b>841</b>/고유 <b>521</b>, <code>landing_dohwaseon</code> 408/304, <code>daily_intro_view</code> 446/232. 일일사주 진입(232)이 메인 도메인 다음으로 큰 입구.</div>
+        <div class="kp"><span class="ic">●</span> <code>domain_page</code> 조회 <b>1,067</b>/고유 <b>677</b>, <code>landing_dohwaseon</code> 546/421, <code>daily_intro_view</code> 482/254. 일일사주 진입(254)이 메인 도메인 다음으로 큰 입구.</div>
       </div>
       <div class="card">
         <h3>회원가입 <span class="tag">login_complete</span></h3>
-        <p class="desc">회원가입은 선택 사항(보관함·정보 재입력 생략 혜택). 활성 717명 중 가입은 72명.</p>
+        <p class="desc">회원가입은 선택 사항(보관함·정보 재입력 생략 혜택). 활성 893명 중 가입은 97명.</p>
         <div class="kpis" style="grid-template-columns:1fr 1fr;margin:18px 0 0">
-          <div class="kpi"><div class="v">72<small>명</small></div><div class="l">고유 가입자</div></div>
-          <div class="kpi"><div class="v">10.0%</div><div class="l">활성 대비 가입률</div></div>
+          <div class="kpi"><div class="v">97<small>명</small></div><div class="l">고유 가입자</div></div>
+          <div class="kpi"><div class="v">10.9%</div><div class="l">활성 대비 가입률</div></div>
         </div>
-        <div class="kp warn"><span class="ic">!</span> 가입률 10.0%(33→72명) — 비로그인으로도 사주를 볼 수 있어 가입 동기가 약함. <b>보관함 가치 소구</b> 필요.</div>
+        <div class="kp warn"><span class="ic">!</span> 가입률 10.9%(활성 893 중 97명) — 비로그인으로도 사주를 볼 수 있어 가입 동기가 약함. <b>보관함 가치 소구</b> 필요.</div>
       </div>
     </div>
   </section>
@@ -174,27 +174,27 @@
 
     <!-- 2-0 연애운 DAU (신규) -->
     <div class="card">
-      <h3>연애운 DAU 추이 <span class="tag">landing_enter + landing_dohwaseon · 일별</span> <span class="pill">누적 총 320명</span></h3>
-      <p class="desc">연애운(사주) 일별 활성 고유유저 (5/20–6/9). <code>landing_dohwaseon</code>(도화선 랜딩 진입)이 <b>5/30부터 계측 시작</b>이라, 그 이전 <b>5/20–5/29 구간은 <code>landing_enter</code>(1화 연애운편 시작 클릭)</b>로 보완해 이어 붙였습니다.
-      &nbsp;<span style="white-space:nowrap"><b style="color:#5b9bd5">●</b> 5/20–5/29 landing_enter</span> &nbsp;<span style="white-space:nowrap"><b style="color:#ff5d8f">●</b> 5/30–6/9 landing_dohwaseon</span></p>
+      <h3>연애운 DAU 추이 <span class="tag">landing_enter + landing_dohwaseon · 일별</span> <span class="pill">누적 총 469명</span></h3>
+      <p class="desc">연애운(사주) 일별 활성 고유유저 (5/20–6/10). <code>landing_dohwaseon</code>(도화선 랜딩 진입)이 <b>5/30부터 계측 시작</b>이라, 그 이전 <b>5/20–5/29 구간은 <code>landing_enter</code>(1화 연애운편 시작 클릭)</b>로 보완해 이어 붙였습니다.
+      &nbsp;<span style="white-space:nowrap"><b style="color:#5b9bd5">●</b> 5/20–5/29 landing_enter</span> &nbsp;<span style="white-space:nowrap"><b style="color:#ff5d8f">●</b> 5/30–6/10 landing_dohwaseon</span></p>
       <div class="chart-box"><canvas id="cLoveDau"></canvas></div>
-      <div class="kp good"><span class="ic">▲</span> <b>누적 총 320명</b>(5/20–5/29 landing_enter 13 + 5/30–6/9 landing_dohwaseon 307, 일별 합). 일평균 <b>약 15명</b>, <b>피크 6/9 152명</b>. <b>6/5 유료배포일(44)</b> 첫 점프 후 6/9 급증 — 전체 DAU 6/9 폭증과 동일 패턴. 5/20–6/4는 한 자릿수로, 실질 성장은 <b>유료배포·인스타 유입 이후</b>.</div>
-      <p class="src">출처: eventsSegmentation · uniques · interval 1 · 5/20–5/29 <code>landing_enter</code> / 5/30–6/9 <code>landing_dohwaseon</code> (dohwaseon-prod 819646)</p>
+      <div class="kp good"><span class="ic">▲</span> <b>누적 총 469명</b>(5/20–5/29 landing_enter 13 + 5/30–6/10 landing_dohwaseon 456, 일별 합). 일평균 <b>약 21명</b>, <b>피크 6/9 152명·6/10 149명</b>. <b>6/5 유료배포일(44)</b> 첫 점프 후 6/9–6/10 급증 — 전체 DAU 폭증과 동일 패턴. 5/20–6/4는 한 자릿수로, 실질 성장은 <b>유료배포·인스타 유입 이후</b>.</div>
+      <p class="src">출처: eventsSegmentation · uniques · interval 1 · 5/20–5/29 <code>landing_enter</code> / 5/30–6/10 <code>landing_dohwaseon</code> (dohwaseon-prod 819646)</p>
     </div>
 
     <!-- 2-1 gender + age -->
     <div class="grid2">
       <div class="card">
         <h3>성별 비중 <span class="tag">여성향 가설</span></h3>
-        <p class="desc">info_form_submit 이벤트속성 gender 기준 (n=210). 여성향 콘텐츠 가설을 검증하는 핵심 지표.</p>
+        <p class="desc">info_form_submit 이벤트속성 gender 기준 (n=293). 여성향 콘텐츠 가설을 검증하는 핵심 지표.</p>
         <div class="chart-box sm"><canvas id="cGender"></canvas></div>
-        <div class="kp good"><span class="ic">✓</span> <b>여성 82.9% · 남성 17.1%</b> — 여성향 가설 더 뚜렷해짐(76%→83%). 콘텐츠·캐릭터·마케팅을 여성 톤에 맞춘 전략이 유효.</div>
+        <div class="kp good"><span class="ic">✓</span> <b>여성 83.3% · 남성 16.7%</b> — 여성향 가설 더 뚜렷해짐(76%→83%). 콘텐츠·캐릭터·마케팅을 여성 톤에 맞춘 전략이 유효.</div>
       </div>
       <div class="card">
         <h3>연령대 비중 <span class="tag">birth_year</span></h3>
-        <p class="desc">출생년도 → 연령 환산 (n≈210). 단일 최다는 1999년생(27세) 38명.</p>
+        <p class="desc">출생년도 → 연령 환산 (n=293). 단일 최다는 1999년생(27세) 40명.</p>
         <div class="chart-box sm"><canvas id="cAge"></canvas></div>
-        <div class="kp"><span class="ic">●</span> <b>20대 57% · 30대 22% · 10대 20%</b>. 핵심은 여전히 <b>20대(특히 1999년생)</b>이나, <b>6/9 유입으로 10대 비중이 5%→20%로 급증</b>(친구 공유 추정).</div>
+        <div class="kp"><span class="ic">●</span> <b>20대 52% · 10대 24% · 30대 23%</b>. 핵심은 여전히 <b>20대(특히 1999년생)</b>이나, <b>6/9–6/10 유입으로 10대 비중이 24%까지 상승</b>(친구 공유 추정).</div>
       </div>
     </div>
 
@@ -208,41 +208,41 @@
       </div>
       <div class="card">
         <h3>캐릭터 선호도 <span class="tag">character_select</span></h3>
-        <p class="desc">캐릭터 선택 고유유저 (n=283, 성별 무관).</p>
+        <p class="desc">캐릭터 선택 고유유저 (n=395, 성별 무관).</p>
         <div class="chart-box sm"><canvas id="cChar"></canvas></div>
-        <div class="kp"><span class="ic">●</span> <b>연우 61.5% · 도윤 38.5%</b>. 결제에서도 연우(22) > 도윤(18)로 선호 일관.</div>
+        <div class="kp"><span class="ic">●</span> <b>연우 60.8% · 도윤 39.2%</b>. 연우 선호가 일관(약 6:4).</div>
       </div>
     </div>
 
     <!-- 2-2.5 콘텐츠 마이크로 퍼널 (신규) -->
     <div class="card">
       <h3>콘텐츠 소비 마이크로 퍼널 <span class="tag">intro → 결과보기 클릭 · 순서형 6단계</span></h3>
-      <p class="desc">서사 경험 <b>앞면 구간</b> 이탈 진단. 인트로 시작(<code>intro_start_clicked</code>) → 캐릭터 선택 → 스토리 진입 → 정보 입력 → 로딩 → <b>결과 보기 클릭</b>(<code>loading_result_clicked</code>, 무료 퍼널 최종 KPI). 순서형·1일 윈도우, 고유 유저 기준 (n=263).</p>
+      <p class="desc">서사 경험 <b>앞면 구간</b> 이탈 진단. 인트로 시작(<code>intro_start_clicked</code>) → 캐릭터 선택 → 스토리 진입 → 정보 입력 → 로딩 → <b>결과 보기 클릭</b>(<code>loading_result_clicked</code>, 무료 퍼널 최종 KPI). 순서형·1일 윈도우, 고유 유저 기준 (n=396).</p>
       <div class="chart-box"><canvas id="cContentFunnel"></canvas></div>
-      <div class="kp warn"><span class="ic">!</span> <b>전체 전환 67.3%</b>(263→177). 이탈은 <b>두 곳에 집중</b> — ① <b>인트로 시작 → 캐릭터 선택 78.3%</b>(−57명, 최대 이탈): 시작 버튼만 누르고 캐릭터 선택 전 이탈. ② <b>스토리 → 정보 입력 88.8%</b>(−23명): 생년월일 등 입력 부담 구간(중앙 37초 소요).</div>
-      <div class="kp good"><span class="ic">✓</span> <b>중반 이후는 견고.</b> 캐릭터 선택→스토리 100%, 정보 입력→로딩 96.7%, <b>로딩→결과 보기 100%</b>(로딩 인내율 양호, 중앙 11초). 일단 캐릭터를 고르면 결과까지 잘 도달 → 개선 레버는 <b>① 시작 직후 캐릭터 진입 유도</b>·<b>② 정보 입력 마찰 완화</b>.</div>
-      <div class="kp good"><span class="ic">✓</span> <b>결과 도달 후 소비 깊이도 충분.</b> 무료 결과 페이지 <b>평균 스크롤 도달률 86.9%</b>(<code>result_page_exit.max_scroll</code>) — 결과 보기 클릭(177명)으로 끝이 아니라 실제로 결과를 거의 끝까지 읽어 내려감. <b>무료 콘텐츠 자체의 흡입력은 검증됨</b> → 결제(유료) 전환 레버는 콘텐츠 길이가 아니라 paywall 설계 쪽.</div>
-      <p class="src">출처: funnels · ordered · conversionWindow 1일 · uniques · intro_start_clicked→character_select→story_scene_start→info_form_submit→loading_enter→loading_result_clicked · 스크롤: result_page_exit.max_scroll (value_avg, 0~100%) (dohwaseon-prod 819646)</p>
+      <div class="kp warn"><span class="ic">!</span> <b>전체 전환 67.2%</b>(396→266). 이탈은 <b>두 곳에 집중</b> — ① <b>인트로 시작 → 캐릭터 선택 77.8%</b>(−88명, 최대 이탈): 시작 버튼만 누르고 캐릭터 선택 전 이탈. ② <b>스토리 → 정보 입력 88.6%</b>(−35명): 생년월일 등 입력 부담 구간(중앙 37초 소요).</div>
+      <div class="kp good"><span class="ic">✓</span> <b>중반 이후는 견고.</b> 캐릭터 선택→스토리 100%, 정보 입력→로딩 97.8%, <b>로딩→결과 보기 99.6%</b>(로딩 인내율 양호, 중앙 11초). 일단 캐릭터를 고르면 결과까지 잘 도달 → 개선 레버는 <b>① 시작 직후 캐릭터 진입 유도</b>·<b>② 정보 입력 마찰 완화</b>.</div>
+      <div class="kp good"><span class="ic">✓</span> <b>결과 도달 후 소비 깊이도 충분.</b> 무료 결과 페이지 스크롤 도달이 매우 깊음 — <code>result_page_exit.max_scroll</code> <b>원시 평균 100% 초과</b>(재진입 시 누적되는 속성이라 정밀 %는 아니나, 대다수가 결과를 끝까지 읽어 내려갔음을 방증). <b>무료 콘텐츠 자체의 흡입력은 검증됨</b> → 결제(유료) 전환 레버는 콘텐츠 길이가 아니라 paywall 설계 쪽.</div>
+      <p class="src">출처: funnels · ordered · conversionWindow 1일 · uniques · intro_start_clicked→character_select→story_scene_start→info_form_submit→loading_enter→loading_result_clicked · 스크롤: result_page_exit.max_scroll (value_avg, 재진입 누적) · 5/6–6/10 (dohwaseon-prod 819646)</p>
     </div>
 
     <!-- 2-3 revenue -->
     <div class="card">
       <h3>수익 재산정 — 매출 비교분석 <span class="tag">payment_completed 과소집계 보정</span></h3>
-      <p class="desc">유료 상품가 <b>4,900원</b>. <code>payment_completed</code>는 <b>40건</b> 잡히지만, 실제 유료결과에 도달한 유저는 <code>paid_result_redirect</code> <b>54명</b>·<code>checkout_success_view</code> <b>57명</b>으로 더 많음 → <b>결제 이벤트가 일부 누락됨</b>. 쿠폰 무료 unlock은 <b>14명</b>(coupon_redeemed)뿐이라, 나머지 격차는 트래킹 안 된 실결제로 판단. 세 가지 기준으로 매출을 재산정해 비교.</p>
+      <p class="desc">유료 상품가 <b>4,900원</b>. <code>payment_completed</code>는 <b>49건(유료 amount&gt;0 30건)</b> 잡히지만, 실제 유료결과에 도달한 유저는 <code>paid_result_redirect</code> <b>60명</b>·<code>checkout_success_view</code> <b>64명</b>으로 더 많음 → <b>결제 이벤트가 일부 누락됨</b>. 쿠폰 무료 unlock은 <b>19명</b>(coupon_redeemed)뿐이라, 나머지 격차는 트래킹 안 된 실결제로 판단. 세 가지 기준으로 매출을 재산정해 비교.</p>
       <div class="grid2" style="align-items:center">
         <div class="chart-box sm"><canvas id="cRev"></canvas></div>
         <div>
           <table>
             <tr><th>산정 기준</th><th style="text-align:right">건수(고유)</th><th style="text-align:right">매출</th></tr>
-            <tr><td>payment_completed<br><small style="color:#b09aa5">실제 청구 amount 합 (확정·하한)</small></td><td class="num">27</td><td class="num">132,300원</td></tr>
-            <tr><td>paid_result_redirect<br><small style="color:#b09aa5">쿠폰14 차감 → 40건 ×4,900 (권장 추정)</small></td><td class="num">54</td><td class="num" style="color:var(--peach)">196,000원</td></tr>
-            <tr><td>checkout_success_view<br><small style="color:#b09aa5">쿠폰14 차감 → 43건 ×4,900</small></td><td class="num">57</td><td class="num">210,700원</td></tr>
-            <tr><td>redirect 전건 ×4,900<br><small style="color:#b09aa5">쿠폰 미차감 (상한)</small></td><td class="num">54</td><td class="num">264,600원</td></tr>
+            <tr><td>payment_completed<br><small style="color:#b09aa5">실제 청구 amount 합 (확정·하한)</small></td><td class="num">30</td><td class="num">147,000원</td></tr>
+            <tr><td>paid_result_redirect<br><small style="color:#b09aa5">쿠폰19 차감 → 41건 ×4,900 (권장 추정)</small></td><td class="num">60</td><td class="num" style="color:var(--peach)">200,900원</td></tr>
+            <tr><td>checkout_success_view<br><small style="color:#b09aa5">쿠폰19 차감 → 45건 ×4,900</small></td><td class="num">64</td><td class="num">220,500원</td></tr>
+            <tr><td>redirect 전건 ×4,900<br><small style="color:#b09aa5">쿠폰 미차감 (상한)</small></td><td class="num">60</td><td class="num">294,000원</td></tr>
           </table>
         </div>
       </div>
-      <div class="kp"><span class="ic">●</span> <b>권장 매출 추정 ≈ 196,000원</b> (paid_result_redirect 54명 − 쿠폰 14명 = 40명 실결제 × 4,900원). 확정 청구액 <b>132,300원은 하한</b>(payment_completed 유료 27건), 쿠폰 미차감 상한은 <b>264,600원</b>. <b>결제 건수도 정의에 따라 27(확정 유료)~40(추정)~54(unlock 도달)</b>로 봐야 함.</div>
-      <div class="kp warn"><span class="ic">!</span> <b>① 데이터 정합성:</b> 추정 실결제 40건인데 확정 유료(<code>payment_completed</code> amount&gt;0) 27건 → 일부 누락 지속. 매출 집계 신뢰도 직결, 트래킹 점검 필요. &nbsp; <b>② 크로스셀:</b> 의향 강함(클릭 37·2차 paywall 13명)이나 완료는 미확정 — 상세는 아래 크로스셀 카드 참고.</div>
+      <div class="kp"><span class="ic">●</span> <b>권장 매출 추정 ≈ 200,900원</b> (paid_result_redirect 60명 − 쿠폰 19명 = 41명 실결제 × 4,900원). 확정 청구액 <b>147,000원은 하한</b>(payment_completed 유료 30건), 쿠폰 미차감 상한은 <b>294,000원</b>. <b>결제 건수도 정의에 따라 30(확정 유료)~41(추정)~60(unlock 도달)</b>로 봐야 함.</div>
+      <div class="kp warn"><span class="ic">!</span> <b>① 데이터 정합성:</b> 추정 실결제 41건인데 확정 유료(<code>payment_completed</code> amount&gt;0) 30건 → 일부 누락 지속. 매출 집계 신뢰도 직결, 트래킹 점검 필요. &nbsp; <b>② 크로스셀:</b> 의향 강함(클릭 39·2차 paywall 17명)이나 완료는 미확정 — 상세는 아래 크로스셀 카드 참고.</div>
       <p class="src">출처: payment_completed(amount/environment) · paid_result_redirect · checkout_success_view · coupon_redeemed · uniques/totals · 단가 4,900원 가정</p>
     </div>
 
@@ -254,28 +254,28 @@
         <div class="chart-box sm"><canvas id="cPayFunnel"></canvas></div>
         <table style="margin-top:8px">
           <tr><th>단계</th><th style="text-align:right">인원</th><th style="text-align:right">비율</th></tr>
-          <tr><td>① 결제 시도 <code>pay_cta_click</code></td><td class="num">93</td><td class="num">100%</td></tr>
-          <tr><td>② 유료결과 도달 <code>paid_result_redirect</code></td><td class="num">52</td><td class="num" style="color:var(--peach)">55.9%</td></tr>
+          <tr><td>① 결제 시도 <code>pay_cta_click</code></td><td class="num">141</td><td class="num">100%</td></tr>
+          <tr><td>② 유료결과 도달 <code>paid_result_redirect</code></td><td class="num">59</td><td class="num" style="color:var(--peach)">41.8%</td></tr>
         </table>
-        <div class="kp"><span class="ic">●</span> 도달율 73.7%→<b>55.9%</b>로 하락 — <b>6/9 대량 유입(저관여 클릭 증가)으로 희석</b>. 미도달 44%는 결제 실패가 아니라 <b>체크아웃 중도이탈</b>(<code>payment_failed</code>는 단 1명). 약관·결제수단·가격 표기 간소화가 레버.</div>
+        <div class="kp"><span class="ic">●</span> 도달율 73.7%→55.9%→<b>41.8%</b>로 추가 하락 — <b>6/9–6/10 대량 유입(저관여 클릭 급증)으로 더 희석</b>. 미도달 58%는 결제 실패가 아니라 <b>체크아웃 중도이탈</b>(<code>payment_failed</code>는 단 1명). 약관·결제수단·가격 표기 간소화가 레버.</div>
         <p class="src">※ 확정 결제 <code>payment_completed</code>(BE webhook)는 FE 유저와 식별 분리로 이 퍼널에 안 이어짐 → 결제완료 기준 전환율은 별도 과제(P0). 본 카드는 FE 도달 기준.</p>
       </div>
       <div class="card">
-        <h3>유료결과 완독률 <span class="tag">58.2%</span></h3>
-        <p class="desc">checkout_success_view(55) → page12_exited(32). 마지막 페이지까지 정독한 비율.</p>
+        <h3>유료결과 완독률 <span class="tag">61.9%</span></h3>
+        <p class="desc">checkout_success_view(63) → page12_exited(39). 마지막 페이지까지 정독한 비율.</p>
         <div class="chart-box sm"><canvas id="cReadFunnel"></canvas></div>
-        <div class="kp"><span class="ic">●</span> 결제자의 <b>58%가 끝까지 정독</b>(48.9%→58.2% 개선, 완독 중앙 약 10분). 결과 길이/구성은 양호한 편.</div>
+        <div class="kp"><span class="ic">●</span> 결제자의 <b>62%가 끝까지 정독</b>(48.9%→58.2%→61.9% 개선, 완독 중앙 약 10분). 결과 길이/구성은 양호한 편.</div>
       </div>
     </div>
 
     <!-- 2-5 dwell + scroll -->
     <div class="card">
       <h3>유료결과 페이지별 체류시간 & 스크롤 <span class="tag">dwell_ms · max_scroll</span></h3>
-      <p class="desc">12개 결과 페이지 평균 체류시간(초). 총독 평균 ≈ 5.5분. 결과페이지 평균 스크롤 깊이는 86.9%로 매우 높음.</p>
+      <p class="desc">12개 결과 페이지 평균 체류시간(초). 총독 평균 ≈ 5.4분. 결과페이지 스크롤 도달은 매우 깊음(원시 max_scroll 평균 100% 초과).</p>
       <div class="chart-box"><canvas id="cDwell"></canvas></div>
-      <div class="kp"><span class="ic">●</span> <b>최장 page7 (55.6초)</b> — 핵심 콘텐츠로 추정, 몰입 최고. <b>최단 page12 (7.1초)·page8 (14.3초)</b> — page8부터 이탈 시작 신호. page8 콘텐츠 점검 권장.</div>
-      <div class="kp good"><span class="ic">✓</span> <b>max_scroll 평균 86.9%</b> — 본 사람은 깊게 본다. 콘텐츠 자체의 흡입력은 충분.</div>
-      <p class="src">출처: pageN_exited.dwell_ms (value_avg) · result_page_exit.max_scroll (value_avg)</p>
+      <div class="kp"><span class="ic">●</span> <b>최장 page7 (52.4초)</b> — 핵심 콘텐츠로 추정, 몰입 최고. <b>최단 page12 (7.0초)·page8 (14.8초)</b> — page8부터 이탈 시작 신호. page8 콘텐츠 점검 권장.</div>
+      <div class="kp good"><span class="ic">✓</span> <b>max_scroll 원시 평균 100% 초과</b>(재진입 누적 속성) — 본 사람은 결과를 끝까지 깊게 읽는다. 콘텐츠 자체의 흡입력은 충분.</div>
+      <p class="src">출처: pageN_exited.dwell_ms (value_avg) · result_page_exit.max_scroll (value_avg, 재진입 누적) · 5/6–6/10</p>
     </div>
 
     <!-- 2-6 UTM -->
@@ -283,14 +283,14 @@
       <h3>유입 채널 (UTM · 신규획득) <span class="tag">initial_referring_domain</span></h3>
       <p class="desc">신규획득 기준 referrer 도메인. 인스타그램 계열이 압도적이며, 다음으로 출처 신호가 없는 <b>직접·미식별 유입(EMPTY)</b>이 큰 덩어리.</p>
       <div class="chart-box"><canvas id="cUtm"></canvas></div>
-      <div class="kp"><span class="ic">●</span> <b>인스타그램 압도(≈345)</b> &gt; 직접·미식별(EMPTY 237) &gt; 페이스북 35 &gt; likelioncc 캠페인 26 &gt; 구글검색 15 &gt; 스레드 12 &gt; 네이버 11 &gt; 에브리타임 6. <b>6/9 급증분도 대부분 인스타</b> → 단일 채널 의존도 더 심화, 채널 다변화 시급.</div>
+      <div class="kp"><span class="ic">●</span> <b>인스타그램 압도(≈265)</b> &gt; 직접·미식별(EMPTY 130) &gt; 구글검색 12 &gt; 페이스북 8 &gt; 네이버 7 &gt; 에브리타임 4. <b>6/9–6/10 급증분도 대부분 인스타</b> → 단일 채널 의존도 더 심화, 채널 다변화 시급. (referrer 기준 · likelioncc는 utm 태그라 별도 카드 참고)</div>
       <div class="kp"><span class="ic">?</span> <b>'직접·미식별(EMPTY)'이란?</b> <code>utm_source</code>·<code>referring_domain</code>이 <b>둘 다 비어있는</b> 유입. ① 주소창 직접 입력·북마크·링크 클릭 등 <b>순수 직접 접속</b>, ② 메신저·인앱 브라우저·HTTPS 보안정책으로 <b>referrer 헤더가 전달되지 않은 경우</b>가 섞여 있음. 식별 신호 자체가 없어 <b>현재 데이터로는 더 세분화 불가</b>(특정 출처로 단정 불가). → <b>해결책: 모든 공유·외부 링크에 UTM 파라미터 강제 부착</b>(예: 카카오 공유 버튼 → <code>?utm_source=kakao</code>)하면 이 덩어리가 식별 채널로 분해됨.</div>
       <p class="src">출처: _active × gp:initial_referring_domain / gp:initial_utm_source · uniques</p>
     </div>
 
     <!-- 2-10 크로스셀 -->
     <div class="card">
-      <h3>크로스셀 — 캐릭터 교차구매 <span class="tag">paidclosing_* · 5/6–6/9</span></h3>
+      <h3>크로스셀 — 캐릭터 교차구매 <span class="tag">paidclosing_* · 5/6–6/10</span></h3>
       <p class="desc">유료 결과 후 '마지막 한마디'(<code>paidclosing</code>) 구간에서 상대 캐릭터(yeonwoo↔doyoon)로 교차 이동·구매가 일어나는지. <b>의향(intent)과 완료(purchase)를 분리</b>해서 본다.</p>
       <div class="grid2">
         <div class="card" style="box-shadow:none;border:none;padding:0">
@@ -302,8 +302,8 @@
           <p style="text-align:center;font-size:12px;color:var(--muted);margin-top:-4px">크로스 클릭 방향 (from→to)</p>
         </div>
       </div>
-      <div class="kp good"><span class="ic">✓</span> <b>의향은 분명히 강하다.</b> 클로징 CTA 노출 50명 중 <b>크로스 선택 37 vs 홈 14</b>. 클릭 후 <b>상대 캐릭터 스토리 진입 100%(30/30)</b>, 두 번째 결제 paywall(<code>pay_cta_click</code>)까지 <b>13명(43.3%)</b> 도달. → 교차 이동 동선은 정상 작동하고 수요도 있음.</div>
-      <div class="kp warn"><span class="ic">!</span> <b>완료(매출)는 Amplitude로 확정 불가.</b> 2차 결제성공화면(<code>checkout_success_view</code>)에 10명이 도달하나 검증하면 — ① <code>character_id</code>가 대부분 <code>(none)</code>이라 <b>상대 캐릭터 라벨 불가</b> ② 양 캐릭터 모두 찍힌 기기는 <b>테스터 1개(device <code>ba381088</code>, 성공화면 17회)뿐</b> ③ <code>payment_completed</code>(BE)는 식별 분리로 funnel 0%. → <b>테스터 제외 시 확정 교차구매 0건 / 다수 미상.</b></div>
+      <div class="kp good"><span class="ic">✓</span> <b>의향은 분명히 강하다.</b> 클로징 CTA 노출 54명 중 <b>크로스 선택 39 vs 홈 15</b>. 클릭 후 <b>상대 캐릭터 스토리 진입 100%(39/39)</b>, 두 번째 결제 paywall(<code>pay_cta_click</code>)까지 <b>17명(43.6%)</b> 도달. → 교차 이동 동선은 정상 작동하고 수요도 있음.</div>
+      <div class="kp warn"><span class="ic">!</span> <b>완료(매출)는 Amplitude로 확정 불가.</b> 2차 결제성공화면(<code>checkout_success_view</code>)에 11명이 도달하나 검증하면 — ① <code>character_id</code>가 대부분 <code>(none)</code>이라 <b>상대 캐릭터 라벨 불가</b> ② 양 캐릭터 모두 찍힌 기기는 <b>테스터 1개(device <code>ba381088</code>, 성공화면 17회)뿐</b> ③ <code>payment_completed</code>(BE)는 식별 분리로 funnel 0%. → <b>테스터 제외 시 확정 교차구매 0건 / 다수 미상.</b></div>
       <div class="kp"><span class="ic">●</span> <b>결론:</b> "의향 강함 · 완료 미확정". 실제 발생 건수·매출·쿠폰 여부는 <b><code>order_id</code> 백엔드(PayApp) 조인으로만 확정</b> 가능. (P0: BE 결제이벤트에 FE 식별자 연결 → 그때 비로소 크로스셀 매출 추적됨)</div>
       <p class="src">출처: paidclosing_*, pay_cta_click, checkout_*, payment_completed · funnel/segmentation · 테스터 device ba381088 제외 권장</p>
     </div>
@@ -312,43 +312,87 @@
   <!-- ============ SECTION 3 ============ -->
   <section>
     <div class="sec-head"><div class="sec-no">3</div><h2>일일사주 (깨비)</h2></div>
-    <p class="sec-sub">배포 5/30 · 분석기간 5/30–6/9 (11일) · <b>결제 기능 없음</b> → 핵심 가치지표는 <b>재방문(리텐션)·공유</b></p>
+    <p class="sec-sub">배포 5/30 · 분석기간 5/30–6/10 (12일) · <b>결제 기능 없음</b> → 핵심 가치지표는 <b>재방문(리텐션)·공유</b></p>
 
     <div class="card">
-      <h3>일일사주 DAU & 퍼널 <span class="tag">daily_*</span> <span class="pill">누적 방문 232명</span></h3>
-      <p class="desc">진입(daily_input_view)·결과도달(daily_result_reach) 일별 추이. 6/1 피크(진입 61) 후 완만한 감소, 6/9 소폭 반등(26). <b>5/30~6/9 누적 고유 방문 232명</b>(daily_intro_view 기준).</p>
+      <h3>일일사주 DAU & 퍼널 <span class="tag">daily_*</span> <span class="pill">누적 방문 254명</span></h3>
+      <p class="desc">진입(daily_input_view)·결과도달(daily_result_reach) 일별 추이. 6/1 피크(진입 61) 후 완만한 감소, 6/9 26 → 6/10 27로 소폭 반등. <b>5/30~6/10 누적 고유 방문 254명</b>(daily_intro_view 기준).</p>
       <div class="chart-box"><canvas id="cDailyDau"></canvas></div>
       <div class="grid2" style="margin-top:14px">
         <div>
-          <div class="kp"><span class="ic">●</span> 진입 일평균 <b>≈24명</b>, 결과도달 일평균 <b>≈17명</b>. 11일 누적 고유: 진입 232 → 결과도달 150 → 공유 35.</div>
+          <div class="kp"><span class="ic">●</span> 진입 일평균 <b>≈24명</b>, 결과도달 일평균 <b>≈17명</b>. 12일 누적 고유: 진입 254 → 결과도달 163 → 공유 38.</div>
         </div>
         <div>
-          <div class="kp good"><span class="ic">✓</span> <b>공유율 23%</b>(결과도달 150 중 35 공유) — 바이럴 잠재력 양호.</div>
+          <div class="kp good"><span class="ic">✓</span> <b>공유율 23%</b>(결과도달 163 중 38 공유) — 바이럴 잠재력 양호.</div>
         </div>
       </div>
-      <p class="src">출처: daily_input_view / daily_result_reach · uniques · interval 1</p>
+      <p class="src">출처: daily_input_view / daily_result_reach · uniques · interval 1 · 5/30–6/10</p>
+    </div>
+
+    <!-- 3-X 성과 하이라이트 (신규) -->
+    <div class="kp good" style="margin:6px 0 18px;font-size:15px"><span class="ic">★</span> <b>재방문(리텐션)은 아직 약하다. 하지만 그 앞단에서 이미 검증된 성과가 있다.</b> ① 광고 수용도(이탈 거의 없음) · ② 크로스셀 trigger 작동 · ③ 긍정 평가 우위 — 아래 3가지가 <b>'습관 형성의 초입'과 '확장 가능성'</b>을 보여준다.</div>
+
+    <div class="card">
+      <h3>① 광고 수용도 — 무료 광고 → 결과 카드 <span class="tag">daily_ad_click → daily_card_flip</span></h3>
+      <p class="desc">쿠팡 파트너스 외부 광고를 거쳐야 결과를 보는 구조. 광고 클릭(<code>daily_ad_click</code>) 후 결과 카드 플립(<code>daily_card_flip</code>)까지 도달한 비율 = <b>광고로 인한 이탈·거부감</b> 진단. 순서형·24h.</p>
+      <div class="grid2" style="align-items:center">
+        <div class="chart-box sm"><canvas id="cDailyAd"></canvas></div>
+        <div>
+          <div class="kp good"><span class="ic">✓</span> <b>이탈 거의 없음 — 93.3% 통과</b>(163→152, <b>−11명</b>). 광고를 '거쳐야 하는 비용'이 아니라 <b>하나의 가벼운 경험</b>으로 수용됨. <i>"나 츄르 사먹게 광고 한 번만 봐줘"</i> — 캐릭터 경험이 광고 거부감을 완화한 케이스.</div>
+          <div class="kp"><span class="ic">●</span> 설계 의도: 영상 광고는 <b>의도적으로 배제</b>, 대신 <b>외부 링크 1회 방문 → 결과 열람</b> 구조로 진입장벽 최소화. → 가볍게 광고 보고 운세 확인하는 <b>습관 형성 초입 달성</b>.</div>
+        </div>
+      </div>
+      <p class="src">출처: funnels · ordered · 24h · uniques · daily_ad_click→daily_card_flip · 5/30–6/10 (chart trMYF2Cv)</p>
+    </div>
+
+    <div class="grid2">
+      <div class="card">
+        <h3>② 크로스셀 노출 전환 <span class="tag">daily_intro_view → daily_crosssell_click</span></h3>
+        <p class="desc">일일사주 진입자 중 결과 마지막의 '연애운 사주 보기'(<code>daily_crosssell_click</code>)를 누른 비율 = 크로스셀 trigger 노출 전환.</p>
+        <div class="chart-box sm"><canvas id="cCrossEntry"></canvas></div>
+        <div class="kp"><span class="ic">●</span> 진입 <b>254명 → 크로스셀 클릭 51명(20.1%)</b>. 일일사주 <b>5명 중 1명</b>이 연애운으로 넘어갈 의향을 보임.</div>
+      </div>
+      <div class="card">
+        <h3>③ 크로스셀 → 연애운 도입 <span class="tag">crosssell → story → info</span></h3>
+        <p class="desc">크로스셀 클릭(<code>daily_crosssell_click</code>) 이후 연애운 스토리 진입(<code>story_cut_view</code>) → 사주 정보 입력(<code>info_form_submit</code>)까지. 순서형·24h.</p>
+        <div class="chart-box sm"><canvas id="cCrossStory"></canvas></div>
+        <div class="kp good"><span class="ic">✓</span> 크로스셀 클릭 <b>59명 → 스토리 42.4%(25명) → 정보입력 33.9%(20명)</b>. <b>일일사주 10명 중 3.4명</b>이 크로스셀 동선을 끝까지 통과 → <b>확장 trigger 검증</b>.</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>④ 사용자 평가 분포 <span class="tag">daily_feedback · type</span></h3>
+      <p class="desc">결과 마지막 평가(맞았다=good / 모르겠다=unsure / 아쉬웠다=bad). 일일운세 선호도 진단 (n=77 고유 평가자).</p>
+      <div class="grid2" style="align-items:center">
+        <div class="chart-box sm"><canvas id="cDailyFeedback"></canvas></div>
+        <div>
+          <div class="kp good"><span class="ic">✓</span> <b>긍정(good) 48.1% · 모르겠다 28.6% · 부정(bad) 23.4%</b>. 순긍정(good−bad) <b>+19명(+24.7%p)</b>, 3점 척도 평균 <b>2.25 / 3.0</b> — 긍정이 부정의 2배.</div>
+          <div class="kp"><span class="ic">●</span> 총 <b>77명</b> 평가 참여(결과도달 151명 대비 51%). '모르겠다' 29%는 <b>적중 체감</b>을 높일 콘텐츠 여지.</div>
+        </div>
+      </div>
+      <p class="src">출처: daily_feedback × type(good/unsure/bad) · uniques · 5/30–6/10 (chart nd596dkq)</p>
     </div>
 
     <div class="card">
       <h3>D+1 리텐션 <span class="tag">N-Day · daily_result_reach</span></h3>
       <p class="desc">오늘 운세를 확인한 유저가 다음날(D+1) 다시 확인하는 비율. '매일 보는 운세' 제품의 핵심 건강지표.</p>
       <div class="chart-box sm"><canvas id="cRet"></canvas></div>
-      <div class="kp warn"><span class="ic">!</span> <b>D+1 7.4% (139명 중 9명)</b>. 일일 반복 제품치고 매우 낮음(6/8 7.8%→6/9 7.4%, 거의 불변) — <b>재방문 훅(푸시·연속출석·어제와 비교 등)이 부재</b>. 깨비 최우선 개선 과제.</div>
-      <p class="src">출처: retention · nday · daily_result_reach → daily_result_reach</p>
+      <div class="kp warn"><span class="ic">!</span> <b>D+1 7.2% (150명 중 10명)</b>. 일일 반복 제품치고 매우 낮음(6/9→6/10 거의 불변) — <b>재방문 훅(푸시·연속출석·어제와 비교 등)이 부재</b>. 깨비 최우선 개선 과제.</div>
+      <p class="src">출처: retention · nday · daily_result_reach → daily_result_reach · 5/30–6/10</p>
     </div>
 
     <div class="grid2">
       <div class="card">
-        <h3>성별 비중 <span class="tag">n=158</span></h3>
+        <h3>성별 비중 <span class="tag">n=174</span></h3>
         <p class="desc">daily_input_submit.gender 기준.</p>
         <div class="chart-box sm"><canvas id="cDailyGender"></canvas></div>
-        <div class="kp good"><span class="ic">✓</span> <b>여성 69.6% · 남성 30.4%</b> — 연애운(83%)과 함께 <b>여성향 가설 일관 검증</b>.</div>
+        <div class="kp good"><span class="ic">✓</span> <b>여성 69.5% · 남성 30.5%</b> — 연애운(83%)과 함께 <b>여성향 가설 일관 검증</b>.</div>
       </div>
       <div class="card">
         <h3>연령대 비중 <span class="tag">birth_year</span></h3>
         <p class="desc">출생년도 환산 (1998~2000년생 밀집). 일부 유아 출생년도는 오입력/이상치.</p>
         <div class="chart-box sm"><canvas id="cDailyAge"></canvas></div>
-        <div class="kp"><span class="ic">●</span> <b>20대 ~57% · 30대 ~23% · 10대 ~17%</b>. 연애운과 유사하게 20대 중심, 10대도 일정 비중(친구공유 유입 추정).</div>
+        <div class="kp"><span class="ic">●</span> <b>20대 ~55% · 30대 ~24% · 10대 ~17%</b>. 연애운과 유사하게 20대 중심, 10대도 일정 비중(친구공유 유입 추정).</div>
       </div>
     </div>
 
@@ -357,13 +401,13 @@
         <h3>유입 채널 <span class="tag">referrer + utm_source 보완</span></h3>
         <p class="desc">신규획득 (일일사주 진입자). referrer 도메인 + utm_source를 합친 보정 뷰 — 두 신호는 상보적(referrer=검색·스레드 강점, utm=캠페인 식별).</p>
         <div class="chart-box sm"><canvas id="cDailyUtm"></canvas></div>
-        <div class="kp"><span class="ic">●</span> <b>인스타그램(94) + 직접·미식별(EMPTY ~79) 양강</b>, <b>likelioncc 캠페인 23</b>, 스레드 10·구글 6·네이버 3. <b>likelioncc는 utm_source 기준 23명</b> — referrer로는 EMPTY에 흡수돼 안 보였던 것(연애운과 동일 패턴). (EMPTY 정의는 연애운 UTM 카드 참고)</div>
+        <div class="kp"><span class="ic">●</span> <b>인스타그램(134) + 직접·미식별(EMPTY ~92) 양강</b>, <b>likelioncc 캠페인 27</b>, 스레드 3. <b>likelioncc는 utm_source 기준 27명</b> — referrer로는 EMPTY에 흡수돼 안 보였던 것(연애운과 동일 패턴). (EMPTY 정의는 연애운 UTM 카드 참고)</div>
       </div>
       <div class="card">
         <h3>체류시간 (단계별) <span class="tag">funnel time</span></h3>
-        <p class="desc">세션 내 완주율 40%. 완료까지 중앙값 37초(평균 66초). 단계 전환 소요시간(초).</p>
+        <p class="desc">세션 내 완주율 ~52%(intro→카드). 완료까지 중앙값 ~33초. 단계 전환 소요시간(초).</p>
         <div class="chart-box sm"><canvas id="cDailyDwell"></canvas></div>
-        <div class="kp"><span class="ic">●</span> <b>최장: 생년월일 입력(21초)</b> — 입력 마찰. <b>최단: 결과생성(3초)</b>. 짧고 가벼운 소비 패턴.</div>
+        <div class="kp"><span class="ic">●</span> <b>최장: 생년월일 입력(22초)</b> — 입력 마찰. <b>최단: 결과생성(3초)</b>. 짧고 가벼운 소비 패턴.</div>
       </div>
     </div>
   </section>
@@ -374,10 +418,10 @@
     <p class="sec-sub">데이터가 말하는 것, 그리고 다음에 할 일</p>
     <div class="card">
       <div class="talk">
-        <div class="line"><div class="who da">DA</div><div class="bubble"><b>검증된 것.</b> ① 여성향 가설 — 연애운 여 83% / 일일 여 70% 일관(오히려 강화). ② 핵심 타깃 <b>20대 여성</b>(6/9 유입으로 10대도 증가). ③ 매출은 처음 본 83,300원이 아니라 <b>추정 ≈196,000원</b>(실결제 ~40건) — <code>payment_completed</code>가 실결제를 일부만 기록 중.</div></div>
-        <div class="line"><div class="who pm">PM</div><div class="bubble"><b>기회손실/이슈 4가지.</b> ① <b>결제 트래킹 누락</b> — 매출 신뢰도 직결, 최우선. ② <b>크로스셀</b> 의향 강함(클릭 37·2차 paywall 13)이나 완료는 BE/테스터 이슈로 미확정. ③ <b>일일사주 D+1 7.4%</b>(139명 중 9명). ④ <b>결제 중도이탈</b> — 실패는 1명뿐, 미도달 44%는 체크아웃에서 망설이다 포기.</div></div>
+        <div class="line"><div class="who da">DA</div><div class="bubble"><b>검증된 것.</b> ① 여성향 가설 — 연애운 여 83% / 일일 여 70% 일관(오히려 강화). ② 핵심 타깃 <b>20대 여성</b>(6/9 유입으로 10대도 증가). ③ 매출은 <b>추정 ≈201,000원</b>(실결제 ~41건 · 확정 147,000원) — <code>payment_completed</code>가 실결제를 일부만 기록 중.</div></div>
+        <div class="line"><div class="who pm">PM</div><div class="bubble"><b>기회손실/이슈 4가지.</b> ① <b>결제 트래킹 누락</b> — 매출 신뢰도 직결, 최우선. ② <b>크로스셀</b> 의향 강함(클릭 39·2차 paywall 17)이나 완료는 BE/테스터 이슈로 미확정. ③ <b>일일사주 D+1 7.2%</b>(150명 중 10명). ④ <b>결제 중도이탈</b> — 실패는 1명뿐, 미도달 58%는 체크아웃에서 망설이다 포기.</div></div>
         <div class="line"><div class="who da">DA</div><div class="bubble"><b>구조적 관찰.</b> 유입이 <b>인스타그램 단일 채널 집중</b>(연애·일일 모두)에 더해 <b>직접·미식별(EMPTY) 비중이 큼</b> → 출처 신호가 없어 분석 사각 → <b>UTM 태깅 정교화</b> 필요. 트래킹이 5/20부터라 무료배포(5/6) 초기 효과는 측정 불가.</div></div>
-        <div class="line"><div class="who pm">PM</div><div class="bubble"><b>그래서 결론.</b> 흡입력(스크롤 87%, page7 몰입)·바이럴(공유 23%)은 검증됐고 6/9 유입으로 트래픽도 커졌다. <b>먼저 숫자를 믿을 수 있게(결제 트래킹) 만들고</b>, 그다음 <b>"한 번→여러 번 / 한 명→여러 캐릭터"</b>의 반복·확장 구간을 깬다.</div></div>
+        <div class="line"><div class="who pm">PM</div><div class="bubble"><b>그래서 결론.</b> 흡입력(스크롤 끝까지 정독, page7 몰입)·바이럴(공유 23%)은 검증됐고 6/9–6/10 유입으로 트래픽도 커졌다. <b>먼저 숫자를 믿을 수 있게(결제 트래킹) 만들고</b>, 그다음 <b>"한 번→여러 번 / 한 명→여러 캐릭터"</b>의 반복·확장 구간을 깬다.</div></div>
       </div>
     </div>
 
@@ -385,17 +429,17 @@
     <p style="font-size:13.5px;color:#8a7480;margin-bottom:14px">매출 재산정 결과 <b>결제 이벤트 정합성</b>이 신규 최우선 과제로 등장했고, 결제 미전환 원인이 '실패'가 아닌 '중도이탈'로 밝혀져 <b>체크아웃 간소화</b> 액션이 추가/재정의됨. 일일사주는 결제 무관 → <b>리텐션·공유</b>에만 집중.</p>
     <div class="actions">
       <div class="act p1" style="border-top-color:#c0392b"><div class="p" style="color:#c0392b">P0 · 데이터 신뢰도 (신규)</div><h4>BE 결제이벤트 ↔ FE 유저 식별 연결</h4><p>근본 원인: <code>payment_completed</code>(BE webhook)가 FE 유저와 <b>device_id/user_id 분리</b> → FE→완료 퍼널이 <b>0%로 끊기고</b> 매출도 과소집계(추정 ~40 vs 확정 유료 27). BE 이벤트에 FE 식별자 주입 → <b>결제 전환율·매출을 믿을 수 있는 숫자로</b>. 모든 매출·전환 판단의 전제.</p></div>
-      <div class="act p1"><div class="p">P1 · 리텐션</div><h4>일일사주 재방문 훅</h4><p>D+1 <b>7.4%(139→9명)</b> → 30%+ 목표. 결제가 없는 제품이므로 <b>재방문 자체가 핵심 가치</b>: 연속 출석·푸시/카톡 알림·"어제와 비교" 도입 후 A/B.</p></div>
-      <div class="act p1"><div class="p">P1 · 매출 즉시 레버</div><h4>크로스셀 전환 설계 + 추적</h4><p>의향 강함(클릭 37·2차 paywall 13명)이나 완료 미확정. ① 두 번째 캐릭터 <b>할인쿠폰·번들가</b>로 전환 촉진 ② <code>checkout_success_view</code>에 <b>character_id 채우기</b> + 추가결제 이벤트 분리 → 크로스셀 매출 가시화.</p></div>
-      <div class="act p2"><div class="p">P2 · 전환 최적화 (재정의)</div><h4>체크아웃 중도이탈 개선</h4><p>미도달 44%는 <b>결제 실패(1명)가 아니라 망설임</b>. 6/9 대량 유입으로 도달율 하락(74%→56%) — 약관·결제수단·가격 표기 간소화로 누수 차단.</p></div>
-      <div class="act p2"><div class="p">P2 · 콘텐츠</div><h4>유료결과 page8 점검</h4><p>완독 58%·page8 체류 급감(14초). page7(56초) 몰입 직후 이탈 시작 → page7→8 구간 길이/구성 재편으로 완독률 ↑.</p></div>
+      <div class="act p1"><div class="p">P1 · 리텐션</div><h4>일일사주 재방문 훅</h4><p>D+1 <b>7.2%(150→10명)</b> → 30%+ 목표. 결제가 없는 제품이므로 <b>재방문 자체가 핵심 가치</b>: 연속 출석·푸시/카톡 알림·"어제와 비교" 도입 후 A/B.</p></div>
+      <div class="act p1"><div class="p">P1 · 매출 즉시 레버</div><h4>크로스셀 전환 설계 + 추적</h4><p>의향 강함(클릭 39·2차 paywall 17명)이나 완료 미확정. ① 두 번째 캐릭터 <b>할인쿠폰·번들가</b>로 전환 촉진 ② <code>checkout_success_view</code>에 <b>character_id 채우기</b> + 추가결제 이벤트 분리 → 크로스셀 매출 가시화.</p></div>
+      <div class="act p2"><div class="p">P2 · 전환 최적화 (재정의)</div><h4>체크아웃 중도이탈 개선</h4><p>미도달 58%는 <b>결제 실패(1명)가 아니라 망설임</b>. 6/9–6/10 대량 유입으로 도달율 하락(74%→56%→42%) — 약관·결제수단·가격 표기 간소화로 누수 차단.</p></div>
+      <div class="act p2"><div class="p">P2 · 콘텐츠</div><h4>유료결과 page8 점검</h4><p>완독 62%·page8 체류 급감(14.8초). page7(52초) 몰입 직후 이탈 시작 → page7→8 구간 길이/구성 재편으로 완독률 ↑.</p></div>
       <div class="act p3"><div class="p">P3 · 성장 기반</div><h4>채널 다변화 & UTM 정교화</h4><p>인스타 의존 완화(스레드·네이버·커뮤니티). 직접·미식별(EMPTY) 덩어리를 식별 채널로 분해하기 위해 <b>모든 공유·외부 링크에 UTM 강제 태깅</b>.</p></div>
     </div>
   </section>
 
   <footer>
-    도화선 사주 지표 리포트 · Amplitude dohwaseon-prod(819646) · 데이터 기준일 2026.06.09<br>
-    분석기간 5/6–6/9 (KST) · 모든 수치는 실 production 데이터 기준 · 비율 지표는 소규모 모수 방향성 참고
+    도화선 사주 지표 리포트 · Amplitude dohwaseon-prod(819646) · 데이터 기준일 2026.06.10<br>
+    분석기간 5/6–6/10 (KST) · 모든 수치는 실 production 데이터 기준 · 비율 지표는 소규모 모수 방향성 참고
   </footer>
 </div>
 
@@ -408,29 +452,29 @@ const noLegend={legend:{display:false}};
 const money=v=>v.toLocaleString('ko-KR');
 
 // 1. 전체 DAU
-new Chart(cDau,{type:'line',data:{labels:['5/21','5/22','5/23','5/24','5/25','5/26','5/27','5/28','5/29','5/30','5/31','6/1','6/2','6/3','6/4','6/5','6/6','6/7','6/8','6/9'],
-datasets:[{data:[2,1,2,2,1,2,2,1,0,10,8,80,70,42,47,75,46,39,136,257],borderColor:PINK,backgroundColor:'rgba(255,93,143,.12)',fill:true,tension:.35,pointRadius:3,pointBackgroundColor:PINK,borderWidth:2.5}]},
+new Chart(cDau,{type:'line',data:{labels:['5/21','5/22','5/23','5/24','5/25','5/26','5/27','5/28','5/29','5/30','5/31','6/1','6/2','6/3','6/4','6/5','6/6','6/7','6/8','6/9','6/10'],
+datasets:[{data:[2,1,2,2,1,2,2,1,0,10,8,80,70,42,47,75,46,39,136,257,240],borderColor:PINK,backgroundColor:'rgba(255,93,143,.12)',fill:true,tension:.35,pointRadius:3,pointBackgroundColor:PINK,borderWidth:2.5}]},
 options:{plugins:noLegend,scales:{y:{beginAtZero:true,grid:{color:'#f3e6ee'}},x:{grid:{display:false}}}}});
 
 // 2. 도메인
 new Chart(cDomain,{type:'bar',data:{labels:['domain_page','landing_dohwaseon','daily_intro_view'],
-datasets:[{label:'조회수(중복)',data:[841,408,446],backgroundColor:PINK2,borderRadius:5},{label:'고유 접속자',data:[521,304,232],backgroundColor:PLUM,borderRadius:5}]},
+datasets:[{label:'조회수(중복)',data:[1067,546,482],backgroundColor:PINK2,borderRadius:5},{label:'고유 접속자',data:[677,421,254],backgroundColor:PLUM,borderRadius:5}]},
 options:{plugins:{legend:{position:'bottom'}},scales:{y:{beginAtZero:true,grid:{color:'#f3e6ee'}},x:{grid:{display:false}}}}});
 
-// 연애운 DAU (스플라이스: 5/20–5/29 landing_enter, 5/30–6/9 landing_dohwaseon)
-new Chart(cLoveDau,{type:'line',data:{labels:['5/20','5/21','5/22','5/23','5/24','5/25','5/26','5/27','5/28','5/29','5/30','5/31','6/1','6/2','6/3','6/4','6/5','6/6','6/7','6/8','6/9'],
-datasets:[{label:'연애운 DAU',data:[0,2,1,2,2,1,2,2,1,0,4,2,6,8,8,7,44,21,15,40,152],
+// 연애운 DAU (스플라이스: 5/20–5/29 landing_enter, 5/30–6/10 landing_dohwaseon)
+new Chart(cLoveDau,{type:'line',data:{labels:['5/20','5/21','5/22','5/23','5/24','5/25','5/26','5/27','5/28','5/29','5/30','5/31','6/1','6/2','6/3','6/4','6/5','6/6','6/7','6/8','6/9','6/10'],
+datasets:[{label:'연애운 DAU',data:[0,2,1,2,2,1,2,2,1,0,4,2,6,8,8,7,44,21,15,40,152,149],
 borderColor:PINK,backgroundColor:'rgba(255,93,143,.12)',fill:true,tension:.35,borderWidth:2.5,pointRadius:3,
 pointBackgroundColor:ctx=>ctx.dataIndex<10?BLUE:PINK,
 segment:{borderColor:ctx=>ctx.p0DataIndex<9?BLUE:PINK}}]},
 options:{plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>c.raw+'명',afterLabel:c=>c.dataIndex<10?'landing_enter':'landing_dohwaseon'}}},scales:{y:{beginAtZero:true,grid:{color:'#f3e6ee'}},x:{grid:{display:false}}}}});
 
 // 연애운 성별
-new Chart(cGender,{type:'doughnut',data:{labels:['여성','남성'],datasets:[{data:[174,36],backgroundColor:[PINK,BLUE],borderWidth:0}]},
-options:{cutout:'62%',plugins:{legend:{position:'bottom'},tooltip:{callbacks:{label:c=>c.label+' '+c.raw+'명 ('+Math.round(c.raw/210*100)+'%)'}}}}});
+new Chart(cGender,{type:'doughnut',data:{labels:['여성','남성'],datasets:[{data:[244,49],backgroundColor:[PINK,BLUE],borderWidth:0}]},
+options:{cutout:'62%',plugins:{legend:{position:'bottom'},tooltip:{callbacks:{label:c=>c.label+' '+c.raw+'명 ('+Math.round(c.raw/293*100)+'%)'}}}}});
 
 // 연애운 연령
-new Chart(cAge,{type:'bar',data:{labels:['10대','20대','30대','40대+'],datasets:[{data:[42,119,47,2],backgroundColor:[PINK2,PINK,PLUM,GRAY],borderRadius:6}]},
+new Chart(cAge,{type:'bar',data:{labels:['10대','20대','30대','40대+'],datasets:[{data:[69,153,67,4],backgroundColor:[PINK2,PINK,PLUM,GRAY],borderRadius:6}]},
 options:{indexAxis:'y',plugins:noLegend,scales:{x:{beginAtZero:true,grid:{color:'#f3e6ee'}},y:{grid:{display:false}}}}});
 
 // 연령x성별
@@ -438,76 +482,92 @@ new Chart(cAgeGender,{type:'bar',data:{labels:['20대','30대'],datasets:[{label
 options:{plugins:{legend:{position:'bottom'}},scales:{y:{beginAtZero:true,stacked:false,grid:{color:'#f3e6ee'}},x:{grid:{display:false}}}}});
 
 // 캐릭터
-new Chart(cChar,{type:'doughnut',data:{labels:['연우 yeonwoo','도윤 doyoon'],datasets:[{data:[174,109],backgroundColor:[PINK,GOLD],borderWidth:0}]},
-options:{cutout:'62%',plugins:{legend:{position:'bottom'},tooltip:{callbacks:{label:c=>c.label+' '+c.raw+'명 ('+Math.round(c.raw/283*100)+'%)'}}}}});
+new Chart(cChar,{type:'doughnut',data:{labels:['연우 yeonwoo','도윤 doyoon'],datasets:[{data:[240,155],backgroundColor:[PINK,GOLD],borderWidth:0}]},
+options:{cutout:'62%',plugins:{legend:{position:'bottom'},tooltip:{callbacks:{label:c=>c.label+' '+c.raw+'명 ('+Math.round(c.raw/395*100)+'%)'}}}}});
 
 // 콘텐츠 마이크로 퍼널 (intro→결과보기, 순서형 6단계)
 new Chart(cContentFunnel,{type:'bar',data:{labels:['인트로 시작\n(intro_start)','캐릭터 선택\n(character_select)','스토리 진입\n(story_scene_start)','정보 입력\n(info_form_submit)','로딩 진입\n(loading_enter)','결과 보기 클릭\n(loading_result_clicked)'],
-datasets:[{data:[263,206,206,183,177,177],backgroundColor:[PLUM,ORANGE,PINK,ORANGE,'#ff8aab',GREEN],borderRadius:6}]},
-options:{plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>c.raw+'명',afterLabel:c=>['기준 100%','직전 78.3% · 누적 78.3%','직전 100% · 누적 78.3%','직전 88.8% · 누적 69.6%','직전 96.7% · 누적 67.3%','직전 100% · 전체전환 67.3%'][c.dataIndex]}}},scales:{y:{beginAtZero:true,grid:{color:'#f3e6ee'}},x:{grid:{display:false}}}}});
+datasets:[{data:[396,308,308,273,267,266],backgroundColor:[PLUM,ORANGE,PINK,ORANGE,'#ff8aab',GREEN],borderRadius:6}]},
+options:{plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>c.raw+'명',afterLabel:c=>['기준 100%','직전 77.8% · 누적 77.8%','직전 100% · 누적 77.8%','직전 88.6% · 누적 68.9%','직전 97.8% · 누적 67.4%','직전 99.6% · 전체전환 67.2%'][c.dataIndex]}}},scales:{y:{beginAtZero:true,grid:{color:'#f3e6ee'}},x:{grid:{display:false}}}}});
 
 // 수익 비교
 new Chart(cRev,{type:'bar',data:{labels:['확정\n(payment_completed)','권장 추정\n(redirect−쿠폰)','success_view\n−쿠폰','상한\n(redirect 전건)'],
-datasets:[{label:'매출(원)',data:[132300,196000,210700,264600],backgroundColor:[GRAY,PINK,PINK2,'#ffd0dd'],borderRadius:6}]},
+datasets:[{label:'매출(원)',data:[147000,200900,220500,294000],backgroundColor:[GRAY,PINK,PINK2,'#ffd0dd'],borderRadius:6}]},
 options:{plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>money(c.raw)+'원'}}},scales:{y:{beginAtZero:true,grid:{color:'#f3e6ee'},ticks:{callback:v=>(v/1000)+'k'}},x:{grid:{display:false}}}}});
 
 // 결제 퍼널 (고유 유저, 이탈 분해)
 new Chart(cPayFunnel,{type:'bar',data:{labels:['결제 시도\n(pay_cta_click)','유료결과 도달\n(paid_result_redirect)'],
-datasets:[{data:[93,52],backgroundColor:[PINK,'#ff8aab'],borderRadius:6}]},
-options:{plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>c.raw+'명',afterLabel:c=>c.dataIndex===1?'도달율 55.9%':'기준 100%'}}},scales:{y:{beginAtZero:true,grid:{color:'#f3e6ee'}},x:{grid:{display:false}}}}});
+datasets:[{data:[141,59],backgroundColor:[PINK,'#ff8aab'],borderRadius:6}]},
+options:{plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>c.raw+'명',afterLabel:c=>c.dataIndex===1?'도달율 41.8%':'기준 100%'}}},scales:{y:{beginAtZero:true,grid:{color:'#f3e6ee'}},x:{grid:{display:false}}}}});
 
 // 완독 퍼널
-new Chart(cReadFunnel,{type:'bar',data:{labels:['결제완료 뷰\n(checkout_success)','완독\n(page12_exited)'],datasets:[{data:[55,32],backgroundColor:[GOLD,PINK],borderRadius:6}]},
-options:{plugins:{legend:{display:false},tooltip:{callbacks:{afterLabel:c=>c.dataIndex===1?'완독률 58.2%':''}}},scales:{y:{beginAtZero:true,grid:{color:'#f3e6ee'}},x:{grid:{display:false}}}}});
+new Chart(cReadFunnel,{type:'bar',data:{labels:['결제완료 뷰\n(checkout_success)','완독\n(page12_exited)'],datasets:[{data:[63,39],backgroundColor:[GOLD,PINK],borderRadius:6}]},
+options:{plugins:{legend:{display:false},tooltip:{callbacks:{afterLabel:c=>c.dataIndex===1?'완독률 61.9%':''}}},scales:{y:{beginAtZero:true,grid:{color:'#f3e6ee'}},x:{grid:{display:false}}}}});
 
 // 페이지별 체류
 new Chart(cDwell,{type:'bar',data:{labels:['p1','p2','p3','p4','p5','p6','p7','p8','p9','p10','p11','p12'],
-datasets:[{label:'평균 체류(초)',data:[25.8,32.5,30.0,29.3,29.4,26.4,55.6,14.3,23.6,26.7,30.4,7.1],
+datasets:[{label:'평균 체류(초)',data:[25.3,30.8,29.2,28.7,29.3,23.9,52.4,14.8,23.7,27.1,31.7,7.0],
 backgroundColor:['#ffb3c8','#ffb3c8','#ffb3c8','#ffb3c8','#ffb3c8','#ffb3c8',PINK,ORANGE,'#ffb3c8','#ffb3c8','#ffb3c8',ORANGE],borderRadius:5}]},
 options:{plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>c.raw+'초'}}},scales:{y:{beginAtZero:true,grid:{color:'#f3e6ee'},title:{display:true,text:'초'}},x:{grid:{display:false}}}}});
 
 // 연애운 UTM
-new Chart(cUtm,{type:'bar',data:{labels:['인스타그램','직접·미식별 (EMPTY)','페이스북','likelioncc 캠페인','구글검색','스레드','네이버','에브리타임'],
-datasets:[{data:[345,237,35,26,15,12,11,6],backgroundColor:[PINK,PLUM,BLUE,GOLD,'#7aa6dd','#9b6bb5','#3fae6b','#c98a3f'],borderRadius:5}]},
+new Chart(cUtm,{type:'bar',data:{labels:['인스타그램','직접·미식별 (EMPTY)','구글검색','페이스북','네이버','에브리타임'],
+datasets:[{data:[265,130,12,8,7,4],backgroundColor:[PINK,PLUM,'#7aa6dd',BLUE,'#3fae6b','#c98a3f'],borderRadius:5}]},
 options:{indexAxis:'y',plugins:noLegend,scales:{x:{beginAtZero:true,grid:{color:'#f3e6ee'}},y:{grid:{display:false}}}}});
 
 // 크로스셀 의향 퍼널
 new Chart(cCrossFunnel,{type:'bar',data:{labels:['크로스 클릭','상대 스토리 진입','2차 결제CTA','2차 성공화면(미확정)'],
-datasets:[{data:[30,30,13,10],backgroundColor:[PINK,'#ff8aab','#ffb3c8','#d9c4cf'],borderRadius:6}]},
-options:{plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>c.raw+'명',afterLabel:c=>['기준 100%','진입 100%','43.3%','33.3%·완료 미확정'][c.dataIndex]}}},scales:{y:{beginAtZero:true,grid:{color:'#f3e6ee'}},x:{grid:{display:false}}}}});
+datasets:[{data:[39,39,17,11],backgroundColor:[PINK,'#ff8aab','#ffb3c8','#d9c4cf'],borderRadius:6}]},
+options:{plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>c.raw+'명',afterLabel:c=>['기준 100%','진입 100%','43.6%','28.2%·완료 미확정'][c.dataIndex]}}},scales:{y:{beginAtZero:true,grid:{color:'#f3e6ee'}},x:{grid:{display:false}}}}});
 
 // 크로스 클릭 방향
 new Chart(cCrossDir,{type:'doughnut',data:{labels:['yeonwoo→doyoon','doyoon→yeonwoo'],datasets:[{data:[25,12],backgroundColor:[PINK,GOLD],borderWidth:0}]},
 options:{cutout:'58%',plugins:{legend:{position:'bottom'},tooltip:{callbacks:{label:c=>c.label+' '+c.raw+'회'}}}}});
 
 // 일일 DAU
-new Chart(cDailyDau,{type:'line',data:{labels:['5/30','5/31','6/1','6/2','6/3','6/4','6/5','6/6','6/7','6/8','6/9'],
-datasets:[{label:'진입(input_view)',data:[9,4,61,45,30,36,20,7,6,21,26],borderColor:PINK,backgroundColor:'rgba(255,93,143,.10)',fill:true,tension:.35,pointRadius:3,borderWidth:2.5},
-{label:'결과도달(result_reach)',data:[8,3,43,28,23,25,12,4,6,15,15],borderColor:BLUE,backgroundColor:'transparent',tension:.35,pointRadius:3,borderWidth:2,borderDash:[5,4]}]},
+new Chart(cDailyDau,{type:'line',data:{labels:['5/30','5/31','6/1','6/2','6/3','6/4','6/5','6/6','6/7','6/8','6/9','6/10'],
+datasets:[{label:'진입(input_view)',data:[9,4,61,45,30,36,20,7,6,21,26,27],borderColor:PINK,backgroundColor:'rgba(255,93,143,.10)',fill:true,tension:.35,pointRadius:3,borderWidth:2.5},
+{label:'결과도달(result_reach)',data:[8,3,43,28,23,25,12,4,6,15,15,18],borderColor:BLUE,backgroundColor:'transparent',tension:.35,pointRadius:3,borderWidth:2,borderDash:[5,4]}]},
 options:{plugins:{legend:{position:'bottom'}},scales:{y:{beginAtZero:true,grid:{color:'#f3e6ee'}},x:{grid:{display:false}}}}});
 
+// 광고 수용도 (ad_click → card_flip)
+new Chart(cDailyAd,{type:'bar',data:{labels:['광고 클릭\n(daily_ad_click)','결과 카드\n(daily_card_flip)'],datasets:[{data:[163,152],backgroundColor:[GOLD,GREEN],borderRadius:6}]},
+options:{plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>c.raw+'명',afterLabel:c=>c.dataIndex===1?'통과 93.3% · 이탈 −11명':'기준 100%'}}},scales:{y:{beginAtZero:true,grid:{color:'#f3e6ee'}},x:{grid:{display:false}}}}});
+
+// 크로스셀 노출 전환 (intro → crosssell)
+new Chart(cCrossEntry,{type:'bar',data:{labels:['일일 진입\n(daily_intro_view)','크로스셀 클릭\n(daily_crosssell_click)'],datasets:[{data:[254,51],backgroundColor:[PLUM,PINK],borderRadius:6}]},
+options:{plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>c.raw+'명',afterLabel:c=>c.dataIndex===1?'전환 20.1%':'기준 100%'}}},scales:{y:{beginAtZero:true,grid:{color:'#f3e6ee'}},x:{grid:{display:false}}}}});
+
+// 크로스셀 → 스토리 → 정보입력
+new Chart(cCrossStory,{type:'bar',data:{labels:['크로스셀 클릭\n(crosssell_click)','연애운 스토리\n(story_cut_view)','정보 입력\n(info_form_submit)'],datasets:[{data:[59,25,20],backgroundColor:[PINK,'#ff8aab',GREEN],borderRadius:6}]},
+options:{plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>c.raw+'명',afterLabel:c=>['기준 100%','42.4%','33.9% · 일일 10명 중 3.4명'][c.dataIndex]}}},scales:{y:{beginAtZero:true,grid:{color:'#f3e6ee'}},x:{grid:{display:false}}}}});
+
+// 사용자 평가 분포
+new Chart(cDailyFeedback,{type:'doughnut',data:{labels:['맞았다 good','모르겠다 unsure','아쉬웠다 bad'],datasets:[{data:[37,22,18],backgroundColor:[GREEN,GOLD,ORANGE],borderWidth:0}]},
+options:{cutout:'60%',plugins:{legend:{position:'bottom'},tooltip:{callbacks:{label:c=>c.label+' '+c.raw+'명 ('+Math.round(c.raw/77*100)+'%)'}}}}});
+
 // 일일 리텐션 (퍼센트 + 인원수)
-const retN=[139,9,7,7,5,1];
+const retN=[150,10,7,7,5,1];
 new Chart(cRet,{type:'bar',data:{labels:['Day 0','Day 1','Day 2','Day 3','Day 4','Day 5'],
-datasets:[{data:[100,7.38,6.03,6.25,4.55,1.1],backgroundColor:['#d9c4cf',ORANGE,PINK2,PINK2,PINK2,PINK2],borderRadius:5}]},
+datasets:[{data:[100,7.19,5.74,6.03,4.46,0.91],backgroundColor:['#d9c4cf',ORANGE,PINK2,PINK2,PINK2,PINK2],borderRadius:5}]},
 options:{plugins:{legend:{display:false},tooltip:{callbacks:{title:c=>c[0].label,label:c=>retN[c.dataIndex]+'명 ('+c.raw+'%)'}}},scales:{y:{beginAtZero:true,grid:{color:'#f3e6ee'},title:{display:true,text:'%'}},x:{grid:{display:false}}}}});
 
 // 일일 성별
-new Chart(cDailyGender,{type:'doughnut',data:{labels:['여성','남성'],datasets:[{data:[110,48],backgroundColor:[PINK,BLUE],borderWidth:0}]},
-options:{cutout:'62%',plugins:{legend:{position:'bottom'},tooltip:{callbacks:{label:c=>c.label+' '+c.raw+'명 ('+Math.round(c.raw/158*100)+'%)'}}}}});
+new Chart(cDailyGender,{type:'doughnut',data:{labels:['여성','남성'],datasets:[{data:[121,53],backgroundColor:[PINK,BLUE],borderWidth:0}]},
+options:{cutout:'62%',plugins:{legend:{position:'bottom'},tooltip:{callbacks:{label:c=>c.label+' '+c.raw+'명 ('+Math.round(c.raw/174*100)+'%)'}}}}});
 
 // 일일 연령
-new Chart(cDailyAge,{type:'bar',data:{labels:['10대','20대','30대','40대+'],datasets:[{data:[29,96,39,6],backgroundColor:[PINK2,PINK,PLUM,GRAY],borderRadius:6}]},
+new Chart(cDailyAge,{type:'bar',data:{labels:['10대','20대','30대','40대+'],datasets:[{data:[32,102,45,7],backgroundColor:[PINK2,PINK,PLUM,GRAY],borderRadius:6}]},
 options:{indexAxis:'y',plugins:noLegend,scales:{x:{beginAtZero:true,grid:{color:'#f3e6ee'}},y:{grid:{display:false}}}}});
 
 // 일일 UTM
-new Chart(cDailyUtm,{type:'bar',data:{labels:['인스타그램','직접·미식별 (EMPTY)','likelioncc 캠페인','스레드','구글','네이버'],
-datasets:[{data:[94,79,23,10,6,3],backgroundColor:[PINK,PLUM,GOLD,'#9b6bb5','#7aa6dd','#3fae6b'],borderRadius:5}]},
+new Chart(cDailyUtm,{type:'bar',data:{labels:['인스타그램','직접·미식별 (EMPTY)','likelioncc 캠페인','스레드'],
+datasets:[{data:[134,92,27,3],backgroundColor:[PINK,PLUM,GOLD,'#9b6bb5'],borderRadius:5}]},
 options:{indexAxis:'y',plugins:noLegend,scales:{x:{beginAtZero:true,grid:{color:'#f3e6ee'}},y:{grid:{display:false}}}}});
 
 // 일일 단계 체류
 new Chart(cDailyDwell,{type:'bar',data:{labels:['intro→입력뷰','입력뷰→입력완료','입력→결과','결과→카드'],
-datasets:[{label:'중앙 소요(초)',data:[1,21,3,12],backgroundColor:['#ffb3c8',PINK,ORANGE,'#ffb3c8'],borderRadius:5}]},
+datasets:[{label:'중앙 소요(초)',data:[1,22,3,7],backgroundColor:['#ffb3c8',PINK,ORANGE,'#ffb3c8'],borderRadius:5}]},
 options:{plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>c.raw+'초'}}},scales:{y:{beginAtZero:true,grid:{color:'#f3e6ee'},title:{display:true,text:'초'}},x:{grid:{display:false}}}}});
 </script>
 </body>
