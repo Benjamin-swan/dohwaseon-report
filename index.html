@@ -221,8 +221,8 @@
       <div class="chart-box"><canvas id="cContentFunnel"></canvas></div>
       <div class="kp warn"><span class="ic">!</span> <b>전체 전환 67.2%</b>(396→266). 이탈은 <b>두 곳에 집중</b> — ① <b>인트로 시작 → 캐릭터 선택 77.8%</b>(−88명, 최대 이탈): 시작 버튼만 누르고 캐릭터 선택 전 이탈. ② <b>스토리 → 정보 입력 88.6%</b>(−35명): 생년월일 등 입력 부담 구간(중앙 37초 소요).</div>
       <div class="kp good"><span class="ic">✓</span> <b>중반 이후는 견고.</b> 캐릭터 선택→스토리 100%, 정보 입력→로딩 97.8%, <b>로딩→결과 보기 99.6%</b>(로딩 인내율 양호, 중앙 11초). 일단 캐릭터를 고르면 결과까지 잘 도달 → 개선 레버는 <b>① 시작 직후 캐릭터 진입 유도</b>·<b>② 정보 입력 마찰 완화</b>.</div>
-      <div class="kp good"><span class="ic">✓</span> <b>결과 도달 후 소비 깊이도 충분.</b> 무료 결과 페이지 스크롤 도달이 매우 깊음 — <code>result_page_exit.max_scroll</code> <b>원시 평균 100% 초과</b>(재진입 시 누적되는 속성이라 정밀 %는 아니나, 대다수가 결과를 끝까지 읽어 내려갔음을 방증). <b>무료 콘텐츠 자체의 흡입력은 검증됨</b> → 결제(유료) 전환 레버는 콘텐츠 길이가 아니라 paywall 설계 쪽.</div>
-      <p class="src">출처: funnels · ordered · conversionWindow 1일 · uniques · intro_start_clicked→character_select→story_scene_start→info_form_submit→loading_enter→loading_result_clicked · 스크롤: result_page_exit.max_scroll (value_avg, 재진입 누적) · 5/6–6/10 (dohwaseon-prod 819646)</p>
+      <div class="kp good"><span class="ic">✓</span> <b>결과 도달 후 소비 깊이도 충분.</b> 무료 결과 페이지 <b>평균 스크롤 도달률 86.8%</b>(<code>result_page_exit.max_scroll</code> · 중앙값 100%) — 결과 보기 클릭(266명)으로 끝이 아니라 실제로 결과를 거의 끝까지 읽어 내려감. <b>무료 콘텐츠 자체의 흡입력은 검증됨</b> → 결제(유료) 전환 레버는 콘텐츠 길이가 아니라 paywall 설계 쪽.</div>
+      <p class="src">출처: funnels · ordered · conversionWindow 1일 · uniques · intro_start_clicked→character_select→story_scene_start→info_form_submit→loading_enter→loading_result_clicked · 스크롤: result_page_exit.max_scroll (value_avg, 100% 초과 재진입분 제외) · 5/6–6/10 (dohwaseon-prod 819646)</p>
     </div>
 
     <!-- 2-3 revenue -->
@@ -271,11 +271,11 @@
     <!-- 2-5 dwell + scroll -->
     <div class="card">
       <h3>유료결과 페이지별 체류시간 & 스크롤 <span class="tag">dwell_ms · max_scroll</span></h3>
-      <p class="desc">12개 결과 페이지 평균 체류시간(초). 총독 평균 ≈ 5.4분. 결과페이지 스크롤 도달은 매우 깊음(원시 max_scroll 평균 100% 초과).</p>
+      <p class="desc">12개 결과 페이지 평균 체류시간(초). 총독 평균 ≈ 5.4분. 결과페이지 평균 스크롤 도달률은 86.8%로 매우 높음.</p>
       <div class="chart-box"><canvas id="cDwell"></canvas></div>
       <div class="kp"><span class="ic">●</span> <b>최장 page7 (52.4초)</b> — 핵심 콘텐츠로 추정, 몰입 최고. <b>최단 page12 (7.0초)·page8 (14.8초)</b> — page8부터 이탈 시작 신호. page8 콘텐츠 점검 권장.</div>
-      <div class="kp good"><span class="ic">✓</span> <b>max_scroll 원시 평균 100% 초과</b>(재진입 누적 속성) — 본 사람은 결과를 끝까지 깊게 읽는다. 콘텐츠 자체의 흡입력은 충분.</div>
-      <p class="src">출처: pageN_exited.dwell_ms (value_avg) · result_page_exit.max_scroll (value_avg, 재진입 누적) · 5/6–6/10</p>
+      <div class="kp good"><span class="ic">✓</span> <b>max_scroll 평균 86.8% · 중앙값 100%</b> — 본 사람은 결과를 끝까지 깊게 읽는다. 콘텐츠 자체의 흡입력은 충분.</div>
+      <p class="src">출처: pageN_exited.dwell_ms (value_avg) · result_page_exit.max_scroll (value_avg, 100% 초과 재진입분 제외) · 5/6–6/10</p>
     </div>
 
     <!-- 2-6 UTM -->
@@ -421,7 +421,7 @@
         <div class="line"><div class="who da">DA</div><div class="bubble"><b>검증된 것.</b> ① 여성향 가설 — 연애운 여 83% / 일일 여 70% 일관(오히려 강화). ② 핵심 타깃 <b>20대 여성</b>(6/9 유입으로 10대도 증가). ③ 매출은 <b>추정 ≈201,000원</b>(실결제 ~41건 · 확정 147,000원) — <code>payment_completed</code>가 실결제를 일부만 기록 중.</div></div>
         <div class="line"><div class="who pm">PM</div><div class="bubble"><b>기회손실/이슈 4가지.</b> ① <b>결제 트래킹 누락</b> — 매출 신뢰도 직결, 최우선. ② <b>크로스셀</b> 의향 강함(클릭 39·2차 paywall 17)이나 완료는 BE/테스터 이슈로 미확정. ③ <b>일일사주 D+1 7.2%</b>(150명 중 10명). ④ <b>결제 중도이탈</b> — 실패는 1명뿐, 미도달 58%는 체크아웃에서 망설이다 포기.</div></div>
         <div class="line"><div class="who da">DA</div><div class="bubble"><b>구조적 관찰.</b> 유입이 <b>인스타그램 단일 채널 집중</b>(연애·일일 모두)에 더해 <b>직접·미식별(EMPTY) 비중이 큼</b> → 출처 신호가 없어 분석 사각 → <b>UTM 태깅 정교화</b> 필요. 트래킹이 5/20부터라 무료배포(5/6) 초기 효과는 측정 불가.</div></div>
-        <div class="line"><div class="who pm">PM</div><div class="bubble"><b>그래서 결론.</b> 흡입력(스크롤 끝까지 정독, page7 몰입)·바이럴(공유 23%)은 검증됐고 6/9–6/10 유입으로 트래픽도 커졌다. <b>먼저 숫자를 믿을 수 있게(결제 트래킹) 만들고</b>, 그다음 <b>"한 번→여러 번 / 한 명→여러 캐릭터"</b>의 반복·확장 구간을 깬다.</div></div>
+        <div class="line"><div class="who pm">PM</div><div class="bubble"><b>그래서 결론.</b> 흡입력(스크롤 평균 87%, page7 몰입)·바이럴(공유 23%)은 검증됐고 6/9–6/10 유입으로 트래픽도 커졌다. <b>먼저 숫자를 믿을 수 있게(결제 트래킹) 만들고</b>, 그다음 <b>"한 번→여러 번 / 한 명→여러 캐릭터"</b>의 반복·확장 구간을 깬다.</div></div>
       </div>
     </div>
 
